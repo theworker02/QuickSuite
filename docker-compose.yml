@@ -1,0 +1,10 @@
+services:
+  quicksuite:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: quicksuite:local
+    container_name: quicksuite
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

@@ -1,0 +1,28 @@
+{
+  "name": "pdf-generator-reader-signer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple PDF generator, reader, and signer",
+  "scripts": {
+    "start": "vite --host 127.0.0.1",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "docker:build": "docker build -t quicksuite:latest .",
+    "docker:run": "docker run --rm -p 8080:8080 quicksuite:latest",
+    "docker:up": "docker compose up --build"
+  },
+  "dependencies": {
+    "@lottiefiles/dotlottie-react": "^0.18.10",
+    "@lottiefiles/dotlottie-web": "^0.70.0",
+    "@radix-ui/themes": "^3.3.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.6.205",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "vite": "^8.0.8"
+  }
+}

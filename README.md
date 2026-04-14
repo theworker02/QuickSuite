@@ -122,7 +122,7 @@ Detailed process: [Release Guide](./docs/RELEASE.md)
 - [Changelog](./docs/CHANGELOG.md)
 - [Security Policy](./docs/SECURITY.md)
 - [Release Guide](./docs/RELEASE.md)
-- [License](./docs/LICENSE)
+- [LICENSE](./docs/LICENSE)
 
 ## License
 
